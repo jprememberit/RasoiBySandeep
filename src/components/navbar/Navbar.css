@@ -1,0 +1,54 @@
+
+
+.navbar-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-family: "Orbitron", system-ui, sans-serif;
+  color: white;
+  cursor: default;
+}
+
+.brand-main {
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+
+.brand-sub {
+  font-size: 13px;
+  font-weight: 400;
+  opacity: 0.75;
+}
+
+
+.navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gooey-scope {
+  position: relative;
+  isolation: isolate;      
+  background: transparent;
+}
+
+
+
+.gooey-nav-container nav ul {
+  gap: 1.2rem;
+  text-transform: capitalize;
+}
+
+.gooey-nav-container nav ul li {
+  color: white;
+}
+
+
+.gooey-nav-container nav ul li.active {
+  color: black;
+}
