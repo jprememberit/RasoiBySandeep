@@ -50,7 +50,13 @@ Komponentene er tilpasset og justert for å passe design og læringsformål.
 
 ### 🛒 Order
 ![Order](public/Screenshots/Order.jpg)
-
+<p align="center">
+  <img src="(public/Screenshots/Home.jpg" width="250" />
+  <img src="public/Screenshots/Menu.jpg" width="250" />
+  <img src="public/Screenshots/Order.jpg" width="250" />
+  <img src="Screenshots/Eventview.jpg" width="250" />
+  <img src="Screenshots/Profile.jpg" width="250" />
+</p>
 ---
 
 ## Formål med prosjektet
