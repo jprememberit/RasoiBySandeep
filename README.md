@@ -43,9 +43,9 @@ Komponentene er tilpasset og justert for å passe design og læringsformål.
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="public/Screenshots/Home.jpg" width="250" />
-  <img src="public/Screenshots/Menu.jpg" width="250" />
-  <img src="public/Screenshots/Order.jpg" width="250" />
+  <img src="Screenshots/Home.jpg" width="250" />
+  <img src="Screenshots/Menu.jpg" width="250" />
+  <img src="Screenshots/Order.jpg" width="250" />
 
 </p>
 ---
